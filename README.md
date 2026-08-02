@@ -63,12 +63,11 @@ Here is a glimpse of what to expect in the portfolio:
 
 ## 📂 Project Structure
 
-```text
-portfolio/
-│── images/          # All images, icons, and illustrations used in the project
-│── output.css       # Compiled Tailwind CSS file
-│── index.html       # Main HTML file containing the portfolio structure
-```
+    .
+    │── images/          # All images, icons, and illustrations used in the project
+    │── output.css       # Compiled Tailwind CSS file
+    │── index.html       # Main HTML file containing the portfolio structure
+    │── README.md        # Project documentation
 
 ---
 
